@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yara Ahmed | Online Quran, Arabic &amp; Islamic Studies Teacher</title>
+<meta name="description" content="Private 1-on-1 online Quran lessons, Tajweed, Quran memorization, Arabic lessons and Islamic Studies for kids and adults with Yara Ahmed — 6 years of teaching experience. Live lessons for learners in the UK, USA, Canada and Australia.">
+<meta name="theme-color" content="#1c2541">
+<meta name="author" content="Yara Ahmed">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yara Ahmed | Online Quran, Arabic &amp; Islamic Studies Teacher">
+<meta property="og:description" content="Private 1-on-1 live Quran, Tajweed, Arabic and Islamic Studies lessons for children and adults. Get in touch on WhatsApp to discuss your learning goals.">
+<meta property="og:locale" content="en_GB">
+<!-- After publishing, add the live address and a share image, e.g.:
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/yara-ahmed/">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/yara-ahmed/share.jpg">
+-->
+<meta name="twitter:card" content="summary">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=Amiri:wght@400&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   1. DESIGN TOKENS
+   ========================================================= */
+:root{
+  --bg:#fbf8f4;           /* warm off-white */
+  --surface:#ffffff;
+  --surface-2:#f3f1fa;    /* lavender mist */
+  --surface-3:#eef3fb;    /* blue mist */
+  --ink:#1c2541;          /* dark navy text */
+  --ink-2:#4a5470;        /* secondary text */
+  --ink-3:#6b7390;        /* muted text */
+  --blue:#4f6fb8;         /* soft blue accent */
+  --blue-deep:#34508f;
+  --lavender:#9a88d6;
+  --lavender-soft:#e4ddf6;
+  --sand:#e9dccb;         /* warm accent from portrait */
+  --line:#e6e2ef;
+  --wa:#1f8f55;           /* WhatsApp green (AA contrast on white) */
+  --wa-deep:#177444;
+  --radius:20px;
+  --radius-sm:12px;
+  --shadow-sm:0 1px 2px rgba(28,37,65,.06),0 2px 8px rgba(28,37,65,.04);
+  --shadow:0 2px 6px rgba(28,37,65,.05),0 14px 34px -12px rgba(52,80,143,.18);
+  --font-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --font-body:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-ar:"Amiri","Traditional Arabic",serif;
+  --wrap:1160px;
+  --header-h:72px;
+}
+
+/* =========================================================
+   2. BASE
+   ========================================================= */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--blue-deep)}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:500;line-height:1.18;margin:0 0 .5em;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.1rem,4.4vw,3.35rem)}
+h2{font-size:clamp(1.7rem,3vw,2.35rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.skip{position:absolute;left:16px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:200;text-decoration:none}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+
+section{padding:96px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:16px}
+.eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor;opacity:.6}
+.section-head{max-width:660px;margin-bottom:52px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-head.center .eyebrow::after{content:"";width:22px;height:1.5px;background:currentColor;opacity:.6}
+.lead{font-size:1.08rem;color:var(--ink-2)}
+
+/* Subtle 8-point geometric motif (CSS/SVG only, used sparingly) */
+.geo{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%239a88d6' stroke-opacity='.16' stroke-width='1'%3E%3Cpath d='M32 8l7 17 17 7-17 7-7 17-7-17-17-7 17-7z'/%3E%3Crect x='20' y='20' width='24' height='24' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");background-size:64px 64px}
+
+/* =========================================================
+   3. BUTTONS
+   ========================================================= */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:999px;font-family:var(--font-body);font-weight:700;font-size:.97rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,transform .2s,box-shadow .2s;line-height:1.2;text-align:center}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 20px -10px rgba(31,143,85,.7)}
+.btn-wa:hover{background:var(--wa-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:#cfd3e3}
+.btn-ghost:hover{border-color:var(--ink);background:#fff}
+.btn-soft{background:var(--surface);color:var(--blue-deep);border-color:var(--line)}
+.btn-soft:hover{border-color:var(--blue);color:var(--ink)}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{background:var(--lavender-soft)}
+.btn-outline-light{color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+/* =========================================================
+   4. HEADER / NAVIGATION
+   ========================================================= */
+.site-header{position:fixed;inset:0 0 auto 0;height:var(--header-h);z-index:100;background:rgba(251,248,244,.86);backdrop-filter:saturate(160%) blur(12px);-webkit-backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
+.site-header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px -18px rgba(28,37,65,.35)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:100%;gap:20px}
+.wordmark{font-family:var(--font-display);font-size:1.45rem;font-weight:500;color:var(--ink);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:block;padding:8px 12px;border-radius:999px;color:var(--ink-2);text-decoration:none;font-weight:600;font-size:.92rem;transition:color .2s,background-color .2s}
+.nav-links a:hover{color:var(--ink);background:var(--surface-2)}
+.nav-links a.active{color:var(--ink);background:var(--surface-2)}
+.nav-cta{padding:10px 18px;font-size:.9rem}
+.menu-toggle{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;color:var(--ink)}
+.menu-toggle svg{width:22px;height:22px}
+.menu-toggle .i-close{display:none}
+.menu-toggle[aria-expanded="true"] .i-close{display:block}
+.menu-toggle[aria-expanded="true"] .i-open{display:none}
+
+/* =========================================================
+   5. HERO
+   ========================================================= */
+.hero{position:relative;padding:calc(var(--header-h) + 64px) 0 88px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 85% 20%,rgba(154,136,214,.20),transparent 70%),radial-gradient(45% 50% at 10% 90%,rgba(79,111,184,.12),transparent 70%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
+.hero h1 em{font-style:italic;color:var(--blue-deep)}
+.hero .lead{max-width:540px;margin-bottom:30px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--ink-2);font-size:.92rem;font-weight:600}
+.hero-facts li{display:flex;align-items:center;gap:8px}
+.hero-facts svg{width:18px;height:18px;color:var(--lavender);flex:none}
+
+.portrait-wrap{position:relative;max-width:430px;margin-left:auto;width:100%}
+.portrait-frame{position:relative;border-radius:220px 220px 28px 28px;overflow:hidden;background:var(--sand);box-shadow:var(--shadow);aspect-ratio:4/5}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.portrait-arch{position:absolute;inset:-14px -14px auto -14px;height:calc(100% + 28px);border:1.5px solid rgba(154,136,214,.45);border-radius:234px 234px 36px 36px;pointer-events:none}
+.ar-accent{position:absolute;right:-6px;top:-34px;font-family:var(--font-ar);font-size:4.4rem;line-height:1;color:var(--lavender);opacity:.35;pointer-events:none}
+.badge{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.badge strong{display:block;font-family:var(--font-display);font-size:1.5rem;font-weight:600;line-height:1;color:var(--ink)}
+.badge span{font-size:.8rem;color:var(--ink-3);font-weight:600;line-height:1.3}
+.badge-exp{left:-40px;bottom:64px}
+.badge-live{right:-24px;top:42%;}
+.badge .dot{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--surface-3);color:var(--blue-deep);flex:none}
+.badge .dot svg{width:20px;height:20px}
+
+/* =========================================================
+   6. TRUST STRIP
+   ========================================================= */
+.strip{padding:0 0 24px}
+.strip-inner{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.strip-item{padding:22px 24px;display:flex;gap:14px;align-items:flex-start}
+.strip-item + .strip-item{border-left:1px solid var(--line)}
+.strip-item svg{width:24px;height:24px;color:var(--blue);flex:none;margin-top:2px}
+.strip-item b{display:block;font-size:.98rem}
+.strip-item span{font-size:.86rem;color:var(--ink-3)}
+
+/* =========================================================
+   7. ABOUT
+   ========================================================= */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.about-quote{position:sticky;top:110px;background:var(--surface-2);border-radius:var(--radius);padding:40px 36px;overflow:hidden}
+.about-quote .geo{position:absolute;inset:0;opacity:.9;pointer-events:none}
+.about-quote blockquote{position:relative;margin:0;font-family:var(--font-display);font-size:1.45rem;line-height:1.4;color:var(--ink)}
+.about-quote figcaption{position:relative;margin-top:18px;font-weight:700;font-size:.9rem;color:var(--blue-deep)}
+.about-body p{color:var(--ink-2)}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.about-points li{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);padding:16px 18px;font-size:.93rem;color:var(--ink-2)}
+.about-points b{display:block;color:var(--ink);font-size:.98rem;margin-bottom:2px}
+
+/* =========================================================
+   8. SERVICES
+   ========================================================= */
+.services{background:linear-gradient(180deg,var(--bg),#f4f2fa 40%,var(--bg))}
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
+.service:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.icon-tile{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;margin-bottom:22px}
+.icon-tile svg{width:26px;height:26px}
+.t-blue{background:var(--surface-3);color:var(--blue-deep)}
+.t-lav{background:var(--lavender-soft);color:#5c4a9e}
+.t-sand{background:#f5ece0;color:#7a5a36}
+.service p{color:var(--ink-2);font-size:.96rem}
+.service ul{margin:6px 0 26px;display:grid;gap:10px}
+.service li{display:flex;gap:10px;font-size:.94rem;color:var(--ink);line-height:1.45}
+.service li::before{content:"";flex:none;width:7px;height:7px;margin-top:.5em;border-radius:2px;transform:rotate(45deg);background:var(--lavender)}
+.service li small{display:block;color:var(--ink-3);font-size:.84rem}
+.service .btn{margin-top:auto;align-self:flex-start;padding:11px 18px;font-size:.9rem}
+
+/* =========================================================
+   9. LEARNERS (ages & levels)
+   ========================================================= */
+.learners-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.learner{border-radius:var(--radius);padding:30px 28px;border:1px solid var(--line);background:#fff}
+.learner .tag{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px;margin-bottom:16px}
+.learner p{color:var(--ink-2);font-size:.96rem;margin:0}
+.levels{display:flex;align-items:center;gap:8px;margin-top:18px}
+.levels span{flex:1;height:6px;border-radius:6px;background:var(--line)}
+.levels span.on{background:linear-gradient(90deg,var(--blue),var(--lavender))}
+
+/* =========================================================
+   10. METHOD
+   ========================================================= */
+.method{background:var(--ink);color:#e7e9f3;position:relative;overflow:hidden}
+.method::before{content:"";position:absolute;inset:0;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.05' stroke-width='1'%3E%3Cpath d='M32 8l7 17 17 7-17 7-7 17-7-17-17-7 17-7z'/%3E%3C/g%3E%3C/svg%3E");background-size:64px 64px;pointer-events:none}
+.method .wrap{position:relative}
+.method h2,.method h3{color:#fff}
+.method .eyebrow{color:#b9c8f0}
+.method .lead{color:#c3c8db}
+.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:26px 22px;transition:background-color .25s,border-color .25s}
+.step:hover{background:rgba(255,255,255,.08);border-color:rgba(185,200,240,.35)}
+.step svg{width:26px;height:26px;color:#b9c8f0;margin-bottom:16px}
+.step h3{font-size:1.08rem;font-family:var(--font-body);font-weight:700;margin-bottom:8px}
+.step p{font-size:.9rem;color:#c3c8db;margin:0;line-height:1.55}
+
+/* Journey */
+.journey{margin-top:64px;padding-top:48px;border-top:1px solid rgba(255,255,255,.12)}
+.journey h3{font-family:var(--font-display);font-weight:500;font-size:1.5rem;margin-bottom:28px}
+.journey ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:j}
+.journey li{counter-increment:j;position:relative;padding-top:52px;font-size:.93rem;color:#c3c8db}
+.journey li::before{content:counter(j);position:absolute;top:0;left:0;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:var(--ink);background:#d9d2f3}
+.journey li b{display:block;color:#fff;font-size:1rem;margin-bottom:4px}
+.journey-cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.journey-cta small{color:#9ea6c0;font-size:.85rem}
+
+/* =========================================================
+   11. QUALIFICATIONS
+   ========================================================= */
+.qual-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.qual{display:flex;gap:20px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px}
+.qual.featured{grid-column:1 / -1;background:linear-gradient(120deg,#fff 0%,var(--surface-3) 100%)}
+.qual .icon-tile{margin:0;flex:none}
+.qual:not(.featured){flex-direction:column;gap:16px}
+@media (max-width:960px){.qual:not(.featured){flex-direction:row;gap:20px}}
+.qual .kind{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.qual h3{font-family:var(--font-body);font-weight:700;font-size:1.06rem;margin:4px 0 4px}
+.qual p{margin:0;color:var(--ink-2);font-size:.93rem}
+.year{display:inline-block;margin-left:6px;font-size:.78rem;font-weight:700;color:var(--blue-deep);background:var(--surface-3);border-radius:999px;padding:2px 9px;vertical-align:middle}
+
+/* =========================================================
+   12. TESTIMONIALS
+   ========================================================= */
+.testimonials{background:linear-gradient(180deg,var(--bg),#f2f0f9)}
+.t-feature{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;margin-bottom:24px}
+.t-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 30px 26px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+.t-card blockquote{margin:0 0 20px;color:var(--ink);font-size:1rem;line-height:1.65}
+.t-card.big blockquote{font-family:var(--font-display);font-size:1.32rem;line-height:1.5}
+.t-card .qmark{font-family:var(--font-display);font-size:3.2rem;line-height:.6;color:var(--lavender);height:26px;margin-bottom:6px}
+.t-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.85rem;color:var(--ink-3);font-weight:600;padding-top:16px;border-top:1px solid var(--line)}
+.t-meta .who{color:var(--ink)}
+.stars{display:inline-flex;gap:2px;color:#d9a43a}
+.stars svg{width:15px;height:15px}
+.src{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--surface-2);color:#5c4a9e}
+.src.fv{background:#e9f6ef;color:#17744a}
+.t-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+.t-grid > .t-card{grid-column:span 2}
+.t-grid > .t-card:nth-child(n+4){grid-column:span 3}
+.t-chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;justify-content:center}
+.t-chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:.92rem;color:var(--ink);display:flex;align-items:center;gap:10px}
+.t-chip i{font-style:normal;color:var(--ink-3);font-size:.8rem;font-weight:600}
+.t-note{text-align:center;margin-top:28px;font-size:.86rem;color:var(--ink-3)}
+
+/* =========================================================
+   13. FAQ
+   ========================================================= */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{font-family:var(--font-body);width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;background:none;border:0;font:inherit;font-weight:700;font-size:1.03rem;color:var(--ink);text-align:left;cursor:pointer}
+.faq-q:hover{color:var(--blue-deep)}
+.faq-q .pm{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .25s,background-color .25s;background:#fff}
+.faq-q .pm svg{width:16px;height:16px}
+.faq-q[aria-expanded="true"] .pm{transform:rotate(45deg);background:var(--surface-2)}
+.faq-a{overflow:hidden;height:0;transition:height .3s ease}
+.faq-a > div{padding:0 4px 22px;color:var(--ink-2);max-width:62ch}
+.faq-a p:last-child{margin:0}
+.no-js .faq-a{height:auto}
+
+/* =========================================================
+   14. CONTACT
+   ========================================================= */
+.contact-card{position:relative;overflow:hidden;border-radius:28px;padding:64px 56px;background:linear-gradient(135deg,#283563 0%,#34508f 55%,#6a5bb0 100%);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.contact-card::after{content:"";position:absolute;right:-60px;bottom:-60px;width:340px;height:340px;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.25' stroke-width='1'%3E%3Cpath d='M32 8l7 17 17 7-17 7-7 17-7-17-17-7 17-7z'/%3E%3Crect x='20' y='20' width='24' height='24' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");background-size:64px 64px;border-radius:50%;pointer-events:none}
+.contact-card h2{color:#fff}
+.contact-card .eyebrow{color:#d9d2f3}
+.contact-card p{color:#dde2f2}
+.contact-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.contact-list{position:relative;z-index:1;display:grid;gap:14px}
+.contact-list a{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;transition:background-color .2s}
+.contact-list a:hover{background:rgba(255,255,255,.17)}
+.contact-list .ci{width:44px;height:44px;border-radius:12px;background:#fff;display:grid;place-items:center;flex:none}
+.contact-list .ci svg{width:22px;height:22px}
+.contact-list small{display:block;color:#cdd3ea;font-size:.8rem;font-weight:600}
+.contact-list b{font-size:1rem}
+.contact-hint{margin-top:22px;font-size:.88rem;color:#cdd3ea}
+.contact-hint b{color:#fff}
+
+/* =========================================================
+   15. FOOTER
+   ========================================================= */
+footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:96px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:flex-start}
+.foot p{color:var(--ink-3);font-size:.92rem;max-width:340px;margin:10px 0 0}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 22px}
+.foot-links a{color:var(--ink-2);text-decoration:none;font-weight:600;font-size:.92rem}
+.foot-links a:hover{color:var(--ink);text-decoration:underline}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);font-size:.85rem;color:var(--ink-3)}
+.foot-bottom a{color:var(--ink-2);font-weight:600}
+
+/* Floating WhatsApp button (mobile) */
+.fab{position:fixed;right:18px;bottom:18px;z-index:90;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:none;place-items:center;box-shadow:0 10px 24px -8px rgba(23,116,68,.6);transition:transform .2s,opacity .25s}
+.fab svg{width:28px;height:28px}
+.fab:hover{transform:scale(1.05)}
+
+/* =========================================================
+   16. SCROLL REVEAL (gentle, optional)
+   ========================================================= */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+/* =========================================================
+   17. RESPONSIVE
+   ========================================================= */
+@media (max-width:1080px){
+  .nav-links a{padding:8px 9px;font-size:.88rem}
+  .method-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:960px){
+  :root{--header-h:66px}
+  section{padding:76px 0}
+  .menu-toggle{display:inline-flex}
+  .nav-cta{display:none}
+  .nav-links{position:fixed;top:var(--header-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:14px 20px 22px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px -20px rgba(28,37,65,.35);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+  .nav-links.open{transform:none;opacity:1;visibility:visible}
+  .nav-links a{padding:13px 14px;font-size:1rem;border-radius:12px}
+  .nav-links .mobile-cta{margin-top:10px}
+  .nav-links .mobile-cta a.btn{display:flex;padding:14px 24px}
+  .hero{padding-top:calc(var(--header-h) + 40px)}
+  .hero-grid{grid-template-columns:1fr;gap:56px}
+  .portrait-wrap{margin:0 auto;max-width:360px}
+  .strip-inner{grid-template-columns:repeat(2,1fr)}
+  .strip-item:nth-child(3){border-left:0}
+  .strip-item:nth-child(n+3){border-top:1px solid var(--line)}
+  .about-grid,.faq-grid{grid-template-columns:1fr;gap:40px}
+  .about-quote{position:relative;top:0}
+  .cards-3,.learners-grid{grid-template-columns:1fr;max-width:620px}
+  .t-feature{grid-template-columns:1fr}
+  .qual-grid{grid-template-columns:1fr}
+  .t-grid{grid-template-columns:1fr 1fr}
+  .t-grid > .t-card,.t-grid > .t-card:nth-child(n+4){grid-column:auto}
+  .journey ol{grid-template-columns:1fr 1fr;row-gap:32px}
+  .contact-card{grid-template-columns:1fr;padding:48px 32px}
+  .fab{display:grid}
+}
+@media (min-width:961px){ .nav-links .mobile-cta{display:none} }
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  section{padding:64px 0}
+  .section-head{margin-bottom:36px}
+  .hero-ctas .btn{width:100%}
+  .badge-exp{left:-6px;bottom:28px}
+  .badge-live{right:-6px}
+  .badge{padding:10px 12px}
+  .badge strong{font-size:1.25rem}
+  .ar-accent{font-size:3.4rem;top:-26px;right:4px}
+  .strip-inner{grid-template-columns:1fr}
+  .strip-item + .strip-item{border-left:0;border-top:1px solid var(--line)}
+  .about-points{grid-template-columns:1fr}
+  .method-grid,.t-grid,.qual-grid,.journey ol{grid-template-columns:1fr}
+  .t-grid > .t-card,.t-grid > .t-card:nth-child(n+4){grid-column:auto}
+  .qual{padding:22px 20px;gap:16px}
+  .t-card{padding:24px 22px 20px}
+  .t-card.big blockquote{font-size:1.15rem}
+  .contact-card{padding:40px 22px;border-radius:22px}
+  .contact-ctas .btn{width:100%}
+  footer{margin-top:64px}
+}
+
+/* =========================================================
+   18. REDUCED MOTION
+   ========================================================= */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Reusable SVG icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.2 4.24-9.44 9.45-9.44a9.38 9.38 0 0 1 6.68 2.77 9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44m8.04-17.48A11.3 11.3 0 0 0 12.04.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.7l6.1-1.6a11.33 11.33 0 0 0 5.36 1.37h.01c6.26 0 11.36-5.1 11.36-11.36 0-3.03-1.18-5.89-3.32-8.03"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 6.5C10 5 7.2 4.5 4 4.8v13.5c3.2-.3 6 .2 8 1.7m0-13.5c2-1.5 4.8-2 8-1.7v13.5c-3.2-.3-6 .2-8 1.7m0-13.5V20"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 20h4L19 9a2.83 2.83 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"/></symbol>
+    <symbol id="i-lamp" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2V16h5v-.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-7 8a7 7 0 0 1 14 0"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M15 10l5-3v10l-5-3M4 6h11v12H4z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zm-9-9h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zm0-13v4l3 2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v4m8-4v4"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6L2.5 9.3l6.6-.8z"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M10 4a2 2 0 1 1 4 0v2h4v4h-2a2 2 0 1 0 0 4h2v4h-4v-2a2 2 0 1 0-4 0v2H6v-4h2a2 2 0 1 0 0-4H6V6h4z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 20V4m0 16h16M8 16l4-5 3 3 5-6"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M14 3H6v18h12V7zm0 0v4h4M9 12h6M9 16h6"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12zm-3.5-1L7 21l5-2.5 5 2.5-1.5-7"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M2 9l10-5 10 5-10 5zm4 2v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16v12H4zM8 8h8M8 11h5m2 5v5l2-1.2 2 1.2v-5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6m0-6L10 14M18 14v6H4V6h6"/></symbol>
+  </defs>
+</svg>
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+<header class="site-header" id="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="wordmark" href="#home">Yara Ahmed</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#method">Teaching Method</a></li>
+      <li><a href="#qualifications">Qualifications</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="mobile-cta"><a class="btn btn-wa" style="width:100%;color:#fff" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Message on WhatsApp</a></li>
+    </ul>
+    <a class="btn btn-wa nav-cta" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Online Quran, Arabic &amp; Islamic Studies Teacher</span>
+      <h1 id="hero-title">Learn the Quran and Arabic with <em>patience, structure</em> and care.</h1>
+      <p class="lead">Private 1-on-1 live lessons for children and adults, shaped around each learner's age, level and goals. Memorization, Tajweed, Arabic reading and Islamic Studies, all from home.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Contact on WhatsApp</a>
+        <a class="btn btn-ghost" href="#services">Explore Services</a>
+      </div>
+      <ul class="hero-facts">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>6 years of teaching</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ages 6 to 50</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>UK · USA · Canada · Australia</li>
+      </ul>
+    </div>
+
+    <div class="portrait-wrap">
+      <span class="ar-accent" lang="ar" aria-hidden="true">اقرأ</span>
+      <div class="portrait-arch" aria-hidden="true"></div>
+      <div class="portrait-frame">
+        <img src="data:image/webp;base64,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" width="640" height="800" alt="Portrait of Yara Ahmed, online Quran and Arabic teacher, smiling in a beige hijab" fetchpriority="high" decoding="async">
+      </div>
+      <div class="badge badge-exp">
+        <div><strong>6</strong></div>
+        <span>years of<br>teaching experience</span>
+      </div>
+      <div class="badge badge-live">
+        <div class="dot"><svg aria-hidden="true"><use href="#i-video"/></svg></div>
+        <span>Live 1-on-1<br>on Zoom</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<div class="strip">
+  <div class="wrap">
+    <ul class="strip-inner">
+      <li class="strip-item"><svg aria-hidden="true"><use href="#i-user"/></svg><div><b>Private 1-on-1</b><span>Full attention every lesson</span></div></li>
+      <li class="strip-item"><svg aria-hidden="true"><use href="#i-globe"/></svg><div><b>100% online</b><span>Live lessons from home</span></div></li>
+      <li class="strip-item"><svg aria-hidden="true"><use href="#i-cal"/></svg><div><b>Flexible scheduling</b><span>Planned around your week</span></div></li>
+      <li class="strip-item"><svg aria-hidden="true"><use href="#i-doc"/></svg><div><b>Lesson reports</b><span>A summary after each session</span></div></li>
+    </ul>
+  </div>
+</div>
+
+<!-- =========================================================
+     ABOUT
+     ========================================================= -->
+<section id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <figure class="about-quote reveal" style="margin:0">
+      <div class="geo" aria-hidden="true"></div>
+      <blockquote>Structured foundations, interactive learning and positive reinforcement, tailored to each student's pace.</blockquote>
+      <figcaption>The teaching approach</figcaption>
+    </figure>
+
+    <div class="about-body reveal">
+      <span class="eyebrow">About Yara</span>
+      <h2 id="about-title">A dedicated teacher, and a team built around your learning</h2>
+      <p>I'm Yara Ahmed, an online Arabic, Quran and Islamic Studies instructor with six years of teaching experience. I hold a Bachelor's Degree in Languages and Translation from Al-Azhar University.</p>
+      <p>I work alongside a specialized team of educators, delivering personalized 1-on-1 live sessions to learners around the world. Together we combine structured foundations, such as Arabic letter forms, pronunciation and vowel diacritics, with interactive games, positive reinforcement through ClassDojo, consistent progress tracking and scheduling that fits each student's pace.</p>
+      <p>Whether you are a parent looking for a patient teacher for your child, or an adult returning to the Quran, the goal is the same: steady progress, real understanding and a love for learning.</p>
+      <ul class="about-points">
+        <li><b>6 years teaching</b>Children and adults, beginner to advanced</li>
+        <li><b>Al-Azhar University</b>B.A. in Languages and Translation</li>
+        <li><b>Specialized team</b>Educators who share the same approach</li>
+        <li><b>Learners worldwide</b>Families in the UK, USA, Canada and Australia</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SERVICES
+     ========================================================= -->
+<section class="services" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Services</span>
+      <h2 id="services-title">What you can learn</h2>
+      <p class="lead">Three focused areas, each adapted to the learner's age, current level and goals.</p>
+    </div>
+
+    <div class="cards-3">
+      <article class="service reveal">
+        <div class="icon-tile t-blue"><svg aria-hidden="true"><use href="#i-book"/></svg></div>
+        <h3>Quran Teaching</h3>
+        <p>Build a confident, correct and lasting relationship with the Quran through careful recitation, memorization and understanding.</p>
+        <ul>
+          <li><span>Quran Memorization (Hifz)<small>Structured memorization with regular revision</small></span></li>
+          <li>Recitation and correction</li>
+          <li>Tajweed rules with practical application</li>
+          <li>Tajweed sciences (Ulum al-Tajweed)</li>
+          <li>Tafsir: understanding the meanings</li>
+        </ul>
+        <a class="btn btn-soft" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Quran%20lessons%20%28memorization%2C%20recitation%20or%20Tajweed%29.%20The%20learner%27s%20age%20is%3A%20___%20and%20the%20current%20level%20is%3A%20___." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ask about Quran lessons</a>
+      </article>
+
+      <article class="service reveal">
+        <div class="icon-tile t-lav"><svg aria-hidden="true"><use href="#i-pen"/></svg></div>
+        <h3>Arabic Language</h3>
+        <p>Strong foundations that make reading the Quran and understanding Arabic feel natural, step by step.</p>
+        <ul>
+          <li>Arabic reading and writing</li>
+          <li><span>Arabic letter forms<small>Initial, medial and final positions</small></span></li>
+          <li>Pronunciation and articulation</li>
+          <li><span>Short vowels and diacritics<small>Fatha, Damma, Kasra and Sukoon</small></span></li>
+        </ul>
+        <a class="btn btn-soft" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Arabic%20language%20lessons.%20The%20learner%27s%20age%20is%3A%20___%20and%20the%20current%20level%20is%3A%20___." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ask about Arabic lessons</a>
+      </article>
+
+      <article class="service reveal">
+        <div class="icon-tile t-sand"><svg aria-hidden="true"><use href="#i-lamp"/></svg></div>
+        <h3>Islamic Studies</h3>
+        <p>Clear, structured lessons that build essential Islamic knowledge in a way that is meaningful at every age.</p>
+        <ul>
+          <li>Structured Islamic Studies lessons</li>
+          <li>Essential Islamic knowledge</li>
+          <li>Age-appropriate lessons for children and adults</li>
+        </ul>
+        <a class="btn btn-soft" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Islamic%20Studies%20lessons.%20The%20learner%27s%20age%20is%3A%20___." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ask about Islamic Studies</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     LEARNERS
+     ========================================================= -->
+<section id="learners" aria-labelledby="learners-title" style="padding-top:40px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Learning for every age</span>
+      <h2 id="learners-title">Lessons that fit the learner, not the other way round</h2>
+      <p class="lead">From a six-year-old meeting the Arabic letters for the first time to an adult perfecting Tajweed, each plan starts with where the student is today.</p>
+    </div>
+    <div class="learners-grid">
+      <article class="learner reveal">
+        <span class="tag t-lav">Children</span>
+        <h3>Engaging and encouraging</h3>
+        <p>Short, focused activities, educational games and ClassDojo rewards keep young learners attentive and motivated, while parents receive a summary after every lesson.</p>
+      </article>
+      <article class="learner reveal">
+        <span class="tag t-blue">Adults</span>
+        <h3>Focused and respectful</h3>
+        <p>Whether you are starting from the alphabet or refining your recitation, lessons move at your pace and around your schedule, with patient correction along the way.</p>
+      </article>
+      <article class="learner reveal">
+        <span class="tag t-sand">All levels</span>
+        <h3>Beginner to advanced</h3>
+        <p>New learners build strong foundations; experienced students deepen their Tajweed, memorization and understanding. Your plan grows as you do.</p>
+        <div class="levels" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     TEACHING METHOD
+     ========================================================= -->
+<section class="method" id="method" aria-labelledby="method-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Teaching method</span>
+      <h2 id="method-title">Structured, supportive and genuinely engaging</h2>
+      <p class="lead">A clear method so students know what they are working on, and parents can see how they are progressing.</p>
+    </div>
+
+    <div class="method-grid">
+      <div class="step reveal"><svg aria-hidden="true"><use href="#i-video"/></svg><h3>Live 1-on-1 on Zoom</h3><p>Personal, real-time lessons with full attention on one learner.</p></div>
+      <div class="step reveal"><svg aria-hidden="true"><use href="#i-chart"/></svg><h3>Structured by level</h3><p>Each plan follows the student's current level and builds step by step.</p></div>
+      <div class="step reveal"><svg aria-hidden="true"><use href="#i-puzzle"/></svg><h3>Interactive activities</h3><p>Educational games and activities that make practice enjoyable.</p></div>
+      <div class="step reveal"><svg aria-hidden="true"><use href="#i-sparkle"/></svg><h3>ClassDojo rewards</h3><p>Positive reinforcement that celebrates effort and keeps motivation high.</p></div>
+      <div class="step reveal"><svg aria-hidden="true"><use href="#i-check"/></svg><h3>Progress tracking</h3><p>Regular tracking so goals stay clear and improvements are visible.</p></div>
+      <div class="step reveal"><svg aria-hidden="true"><use href="#i-doc"/></svg><h3>Lesson summary reports</h3><p>A detailed summary sent to the student or parent after every session.</p></div>
+      <div class="step reveal"><svg aria-hidden="true"><use href="#i-award"/></svg><h3>Achievement certificates</h3><p>Milestones are recognised with certificates that students can be proud of.</p></div>
+      <div class="step reveal"><svg aria-hidden="true"><use href="#i-cal"/></svg><h3>Flexible scheduling</h3><p>Lesson times arranged around school, work and family life.</p></div>
+    </div>
+
+    <div class="journey reveal">
+      <h3>How getting started works</h3>
+      <ol>
+        <li><b>Message on WhatsApp</b>Introduce the learner: age, subject and current level.</li>
+        <li><b>Discuss your goals</b>Talk through needs, schedule and lesson details directly with Yara.</li>
+        <li><b>Agree on next steps</b>Choose the plan and timing that suit you.</li>
+        <li><b>Try a 20-minute lesson</b>A short trial can then be arranged before regular lessons begin.</li>
+      </ol>
+      <div class="journey-cta">
+        <a class="btn btn-light" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20would%20like%20to%20ask%20about%20a%2020-minute%20trial%20lesson.%20The%20learner%27s%20age%20is%3A%20___%2C%20the%20subject%20is%3A%20___%2C%20and%20our%20time%20zone%20is%3A%20___." target="_blank" rel="noopener"><svg aria-hidden="true" style="color:var(--wa)"><use href="#i-wa"/></svg>Ask About a 20-Minute Trial</a>
+        <small>Trial times are agreed together on WhatsApp. Nothing is booked automatically.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     QUALIFICATIONS
+     ========================================================= -->
+<section id="qualifications" aria-labelledby="qual-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Qualifications</span>
+      <h2 id="qual-title">Education and professional training</h2>
+      <p class="lead">An academic background in languages, supported by ongoing teaching and communication training.</p>
+    </div>
+    <div class="qual-grid">
+      <div class="qual featured reveal">
+        <div class="icon-tile t-blue"><svg aria-hidden="true"><use href="#i-grad"/></svg></div>
+        <div>
+          <span class="kind">Academic degree</span>
+          <h3>Bachelor's Degree in Languages and Translation</h3>
+          <p>Al-Azhar University</p>
+        </div>
+      </div>
+      <div class="qual reveal">
+        <div class="icon-tile t-lav"><svg aria-hidden="true"><use href="#i-cert"/></svg></div>
+        <div>
+          <span class="kind">Certificate of participation</span>
+          <h3>STEP Program <span class="year">2025</span></h3>
+          <p>Official Certificate of Participation</p>
+        </div>
+      </div>
+      <div class="qual reveal">
+        <div class="icon-tile t-lav"><svg aria-hidden="true"><use href="#i-cert"/></svg></div>
+        <div>
+          <span class="kind">Teaching training</span>
+          <h3>Educast TEFL <span class="year">2025</span></h3>
+          <p>Practical Teaching Assignments &amp; Training</p>
+        </div>
+      </div>
+      <div class="qual reveal">
+        <div class="icon-tile t-sand"><svg aria-hidden="true"><use href="#i-cert"/></svg></div>
+        <div>
+          <span class="kind">Course resources</span>
+          <h3>British Council <span class="year">2025</span></h3>
+          <p>Intermediate English &amp; Communication Resources</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     TESTIMONIALS
+     Source: client-supplied screenshots (Fiverr reviews & WhatsApp
+     messages). Names withheld for privacy.
+     ========================================================= -->
+<section class="testimonials" id="testimonials" aria-labelledby="t-title">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Testimonials</span>
+      <h2 id="t-title">What parents and students say</h2>
+      <p class="lead">Genuine feedback from families and learners, shared from Fiverr reviews and WhatsApp messages.</p>
+    </div>
+
+    <div class="t-feature">
+      <figure class="t-card big reveal" style="margin:0">
+        <div class="qmark" aria-hidden="true">&ldquo;</div>
+        <blockquote>Thank you for your dedication and efforts in teaching the Quran to the kids. Your teaching style is patient, kind, and engaging, which makes it easier for them to stay attentive and understand the lessons. The kids are enjoying the classes and are motivated to do better because of your positive approach.</blockquote>
+        <figcaption class="t-meta"><span class="who">Parent, Canada</span><span class="src">Via WhatsApp</span></figcaption>
+      </figure>
+      <figure class="t-card reveal" style="margin:0">
+        <div class="qmark" aria-hidden="true">&ldquo;</div>
+        <blockquote>My children have been learning with Miss Yara and I've noticed significant improvement in their Arabic comprehension and Islamic studies. She is patient with them and helps them learn the proper way. She is also flexible with me and allows me to reschedule if there is a change in my plans.</blockquote>
+        <figcaption class="t-meta"><span class="who">Parent, Australia</span><span class="src">Via WhatsApp</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="t-grid">
+      <figure class="t-card reveal" style="margin:0">
+        <blockquote>Excellent Quran teacher! Very patient, knowledgeable, and professional. The lessons are clear, well-structured, and easy to follow. I really appreciate the attention to proper pronunciation and Tajweed. Highly recommended for anyone looking to improve their Quran recitation.</blockquote>
+        <figcaption class="t-meta"><span class="who">Fiverr client, Canada</span><span class="stars" aria-label="Rated 5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></figcaption>
+      </figure>
+      <figure class="t-card reveal" style="margin:0">
+        <blockquote>Yara has been very easy to communicate with and gets back to me in a timely manner. My daughter feels very comfortable and confident with Yara. I am very happy to have found someone that can adapt to my daughter and her learning style.</blockquote>
+        <figcaption class="t-meta"><span class="who">Parent, Canada</span><span class="stars" aria-label="Rated 5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></figcaption>
+      </figure>
+      <figure class="t-card reveal" style="margin:0">
+        <blockquote>Yara is very professional, efficient, understanding and polite. Her communication skills are excellent. Yara made the whole process smooth and easy, clear and concise. She is an excellent teacher.</blockquote>
+        <figcaption class="t-meta"><span class="who">Fiverr client, United Kingdom</span><span class="stars" aria-label="Rated 5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></figcaption>
+      </figure>
+      <figure class="t-card reveal" style="margin:0">
+        <blockquote>It's been spiritually uplifting&hellip; I enjoy the correction made while reciting and attention to detail. The teachers have a good knowledge about tajweed and recitation&hellip; Overall I had a lovely experience with my teachers and I learnt a lot on the way.</blockquote>
+        <figcaption class="t-meta"><span class="who">Zaakira, Australia</span><span class="src">Via WhatsApp</span></figcaption>
+      </figure>
+      <figure class="t-card reveal" style="margin:0">
+        <blockquote>MashaAllah, Yara Ahmed is very patient with me and makes sure if you have any questions she answers very well.</blockquote>
+        <figcaption class="t-meta"><span class="who">Fiverr client, United States</span><span class="stars" aria-label="Rated 5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></figcaption>
+      </figure>
+    </div>
+
+    <div class="t-chips reveal">
+      <span class="t-chip">"Great teacher and playful with kids" <i>Saudi Arabia</i></span>
+      <span class="t-chip">"Great with kids, very kind and professional." <i>Canada</i></span>
+      <span class="t-chip">"Great teacher, very knowledgeable." <i>Canada</i></span>
+    </div>
+    <p class="t-note">Some names are withheld to protect learner privacy. Some quotes are shortened. <a href="https://www.fiverr.com/s/yeWraVb" target="_blank" rel="noopener">Read all reviews on Fiverr</a>.</p>
+  </div>
+</section>
+
+<!-- =========================================================
+     FAQ
+     ========================================================= -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="section-head reveal" style="margin-bottom:0">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <p class="lead">Can't find what you're looking for? Send a message on WhatsApp and you'll get a personal reply.</p>
+      <a class="btn btn-wa" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener" style="margin-top:8px"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ask a question</a>
+    </div>
+
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">Are lessons online?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-1" role="region" aria-labelledby="faq-1-btn"><div><p>Yes. All lessons are 100% online as live sessions on Zoom, so you can learn from home wherever you are, including the UK, USA, Canada and Australia.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">Do you teach children and adults?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-2" role="region" aria-labelledby="faq-2-btn"><div><p>Yes. Lessons are available for learners aged 6 to 50, from complete beginners to advanced students. The approach, pace and activities are adapted to each learner's age.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">Are lessons individual or group-based?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-3" role="region" aria-labelledby="faq-3-btn"><div><p>Lessons are private, 1-on-1 sessions, so every lesson focuses entirely on one learner's needs and progress.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">How do trial lessons work?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-4" role="region" aria-labelledby="faq-4-btn"><div><p>Start by sending a message on WhatsApp with the learner's age, the subject you're interested in and your goals. After discussing your needs, a 20-minute trial lesson can be arranged at a time you agree on together.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">What subjects do you teach?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-5" role="region" aria-labelledby="faq-5-btn"><div><p>Three areas: <strong>Quran</strong> (memorization, recitation and correction, Tajweed, Tajweed sciences and Tafsir), <strong>Arabic</strong> (reading, writing, letter forms, pronunciation and diacritics) and <strong>Islamic Studies</strong> (structured, age-appropriate lessons covering essential knowledge).</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-6-btn">Do you offer personalized learning plans?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-6" role="region" aria-labelledby="faq-6-btn"><div><p>Yes. Every plan is based on the student's age, current level and learning goals, with regular progress tracking and a lesson summary after each session.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-7-btn">Who teaches the lessons?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-7" role="region" aria-labelledby="faq-7-btn"><div><p>Yara works alongside a specialized team of educators who follow the same personalized, structured approach. You can discuss teacher arrangements for your learner directly on WhatsApp.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-8" id="faq-8-btn">How much do lessons cost?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-8" role="region" aria-labelledby="faq-8-btn"><div><p>Because every learner's plan is different, details are shared personally on WhatsApp once we understand the student's needs and schedule.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 style="margin:0;font-size:inherit"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-9" id="faq-9-btn">How can I contact you?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-9" role="region" aria-labelledby="faq-9-btn"><div><p>The quickest way is WhatsApp at <a href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener">+20 105 520 1638</a>. You can also find Yara on <a href="https://www.fiverr.com/s/yeWraVb" target="_blank" rel="noopener">Fiverr</a>.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CONTACT
+     ========================================================= -->
+<section id="contact" aria-labelledby="contact-title" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <div style="position:relative;z-index:1">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">Let's talk about your learning goals</h2>
+        <p>Tell Yara a little about the learner: their age, what they'd like to learn and where they are starting from. You'll receive a personal reply to plan the next steps together.</p>
+        <div class="contact-ctas">
+          <a class="btn btn-light" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20would%20like%20to%20ask%20about%20a%2020-minute%20trial%20lesson.%20The%20learner%27s%20age%20is%3A%20___%2C%20the%20subject%20is%3A%20___%2C%20and%20our%20time%20zone%20is%3A%20___." target="_blank" rel="noopener"><svg aria-hidden="true" style="color:var(--wa)"><use href="#i-wa"/></svg>Ask About a 20-Minute Trial</a>
+          <a class="btn btn-outline-light" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener">Discuss Your Learning Goals</a>
+        </div>
+      </div>
+      <div class="contact-list">
+        <a href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener">
+          <span class="ci" style="color:var(--wa)"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+          <span><small>WhatsApp</small><b>+20 105 520 1638</b></span>
+        </a>
+        <a href="https://www.fiverr.com/s/yeWraVb" target="_blank" rel="noopener">
+          <span class="ci" style="color:#1dbf73"><svg aria-hidden="true"><use href="#i-ext"/></svg></span>
+          <span><small>Fiverr profile</small><b>View Yara on Fiverr</b></span>
+        </a>
+        <p class="contact-hint">Helpful to include: <b>learner's age</b>, <b>subject</b> and <b>your time zone</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="wordmark" href="#home">Yara Ahmed</a>
+        <p>Online Quran, Arabic and Islamic Studies lessons. Private 1-on-1 live sessions for children and adults.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="foot-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#method">Teaching Method</a></li>
+          <li><a href="#qualifications">Qualifications</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="year">2026</span> Yara Ahmed. All rights reserved.</span>
+      <span><a href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener">WhatsApp</a> &nbsp;·&nbsp; <a href="https://www.fiverr.com/s/yeWraVb" target="_blank" rel="noopener">Fiverr</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/201055201638?text=Hello%20Yara%2C%20I%20am%20interested%20in%20your%20Quran%20and%20Arabic%20lessons.%20I%20would%20like%20to%20know%20more%20about%20your%20teaching%20programs." target="_blank" rel="noopener" aria-label="Message Yara on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<script>
+/* =========================================================
+   SITE SCRIPT (vanilla JS)
+   ========================================================= */
+(function () {
+  var body = document.body;
+  body.classList.remove('no-js');
+  body.classList.add('js');
+
+  /* ---- Header shadow on scroll ---- */
+  var header = document.querySelector('.site-header');
+  function onScroll() { header.classList.toggle('scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---- Mobile menu ---- */
+  var toggle = document.querySelector('.menu-toggle');
+  var links = document.getElementById('nav-links');
+  function setMenu(open) {
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    links.classList.toggle('open', open);
+  }
+  toggle.addEventListener('click', function () {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+  links.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setMenu(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); toggle.focus(); }
+  });
+  document.addEventListener('click', function (e) {
+    if (links.classList.contains('open') && !e.target.closest('.nav')) setMenu(false);
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth > 960) setMenu(false); });
+
+  /* ---- Active nav link while scrolling ---- */
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  var sections = navAnchors.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          var id = '#' + en.target.id;
+          navAnchors.forEach(function (a) {
+            var on = a.getAttribute('href') === id;
+            a.classList.toggle('active', on);
+            if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { spy.observe(s); });
+  }
+
+  /* ---- FAQ accordion ---- */
+  var questions = document.querySelectorAll('.faq-q');
+  function closeItem(btn) {
+    var panel = document.getElementById(btn.getAttribute('aria-controls'));
+    panel.style.height = panel.scrollHeight + 'px';
+    requestAnimationFrame(function () { panel.style.height = '0px'; });
+    btn.setAttribute('aria-expanded', 'false');
+  }
+  function openItem(btn) {
+    var panel = document.getElementById(btn.getAttribute('aria-controls'));
+    panel.style.height = panel.scrollHeight + 'px';
+    btn.setAttribute('aria-expanded', 'true');
+    panel.addEventListener('transitionend', function done() {
+      if (btn.getAttribute('aria-expanded') === 'true') panel.style.height = 'auto';
+      panel.removeEventListener('transitionend', done);
+    });
+  }
+  questions.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var isOpen = btn.getAttribute('aria-expanded') === 'true';
+      questions.forEach(function (other) {
+        if (other !== btn && other.getAttribute('aria-expanded') === 'true') closeItem(other);
+      });
+      if (isOpen) closeItem(btn); else openItem(btn);
+    });
+  });
+
+  /* ---- Gentle reveal on scroll ---- */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reveals = document.querySelectorAll('.reveal');
+  if (!reduce && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---- Footer year ---- */
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
